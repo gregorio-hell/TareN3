@@ -25,5 +25,10 @@ app.MapControllerRoute(
     pattern: "{controller=Home}/{action=Index}/{id?}")
     .WithStaticAssets();
 
+// Ruta específica para Mascotas
+app.MapControllerRoute(
+    name: "mascotas",
+    pattern: "Mascotas/{action=Index}/{id?}",
+    defaults: new { controller = "Mascotas" });
 
 app.Run();
