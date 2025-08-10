@@ -30,5 +30,10 @@ app.MapControllerRoute(
     name: "mascotas",
     pattern: "Mascotas/{action=Index}/{id?}",
     defaults: new { controller = "Mascotas" });
+// Ruta específica para ProductosMascota
+app.MapControllerRoute(
+    name: "productosMascota",
+    pattern: "ProductosMascota/{action=Index}/{id?}",
+    defaults: new { controller = "ProductosMascota" });
 
 app.Run();

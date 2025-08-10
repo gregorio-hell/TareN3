@@ -1,0 +1,25 @@
+@model IEnumerable<Tarea3._1.Models.ProductoMascota>
+@{
+    ViewData["Title"] = "Productos para Mascotas";
+}
+<h2>Productos para Mascotas</h2>
+<a class="btn btn-primary" href="/ProductosMascota/Create">Registrar nuevo producto</a>
+<table class="table mt-3">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Descripción</th>
+            <th>Precio</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var producto in Model)
+        {
+            <tr>
+                <td>@producto.Nombre</td>
+                <td>@producto.Descripcion</td>
+                <td>@producto.Precio.ToString("C")</td>
+            </tr>
+        }
+    </tbody>
+</table>
